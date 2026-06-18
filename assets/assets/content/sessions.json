@@ -1,0 +1,77 @@
+{
+  "version": "1.0.0",
+  "sessions": [
+    {
+      "id": "ses01",
+      "title": "كيف تحيّي جدّك",
+      "topic": "التحيات واحترام الكبار",
+      "teacher": "أ. منى",
+      "teacherEmoji": "👩‍🏫",
+      "weekday": "السبت",
+      "time": "5:00 م (بتوقيتك)",
+      "ageMin": 4,
+      "ageMax": 7,
+      "capacity": 6,
+      "enrolled": 4
+    },
+    {
+      "id": "ses02",
+      "title": "عادات العيد",
+      "topic": "عيد الفطر وعيد الأضحى",
+      "teacher": "أ. خالد",
+      "teacherEmoji": "👨‍🏫",
+      "weekday": "الأحد",
+      "time": "6:00 م (بتوقيتك)",
+      "ageMin": 6,
+      "ageMax": 9,
+      "capacity": 6,
+      "enrolled": 6
+    },
+    {
+      "id": "ses03",
+      "title": "كشتة في الصحراء",
+      "topic": "التخييم وحياة البادية",
+      "teacher": "أ. سارة",
+      "teacherEmoji": "👩‍🏫",
+      "weekday": "الجمعة",
+      "time": "4:30 م (بتوقيتك)",
+      "ageMin": 7,
+      "ageMax": 12,
+      "capacity": 6,
+      "enrolled": 3
+    },
+    {
+      "id": "ses04",
+      "title": "القهوة والضيافة",
+      "topic": "كرم الضيافة السعودية",
+      "teacher": "أ. منى",
+      "teacherEmoji": "👩‍🏫",
+      "weekday": "الثلاثاء",
+      "time": "5:30 م (بتوقيتك)",
+      "ageMin": 8,
+      "ageMax": 12,
+      "capacity": 6,
+      "enrolled": 5
+    }
+  ],
+  "grandparentMessages": [
+    {
+      "id": "gm01",
+      "fromName": "جدّتك نورة",
+      "fromEmoji": "👵",
+      "transcriptAr": "هلا بحبيبي، جدّتك تشتاق لك. تعال السعودية بسرعة عشان نسوّي كبسة سوا.",
+      "transcriptEn": "Hello my dear, your grandmother misses you. Come to Saudi soon so we make kabsa together.",
+      "durationSeconds": 12,
+      "listened": false
+    },
+    {
+      "id": "gm02",
+      "fromName": "جدّك علي",
+      "fromEmoji": "👴",
+      "transcriptAr": "يا بطل، سمعت إنك تتعلم عربي. عيّل شاطر! بنتكلم بالتلفون السبت إن شاء الله.",
+      "transcriptEn": "O champion, I heard you're learning Arabic. Clever boy! We'll talk on the phone Saturday, God willing.",
+      "durationSeconds": 15,
+      "listened": false
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "stamps": [
+    {"id": "greetings", "title": "التحيات", "titleEn": "Greetings", "emoji": "👋", "requiredLessons": 3, "color": "0xFF1B7A4B"},
+    {"id": "food", "title": "الطعام", "titleEn": "Food", "emoji": "🍽️", "requiredLessons": 2, "color": "0xFFD4A017"},
+    {"id": "clothing", "title": "الملابس", "titleEn": "Clothing", "emoji": "👕", "requiredLessons": 1, "color": "0xFF7A4B1B"},
+    {"id": "geography", "title": "الجغرافيا", "titleEn": "Geography", "emoji": "🗺️", "requiredLessons": 2, "color": "0xFF1B5E7A"},
+    {"id": "history", "title": "التاريخ", "titleEn": "History", "emoji": "🏛️", "requiredLessons": 1, "color": "0xFF7A1B4B"},
+    {"id": "religion", "title": "الدين", "titleEn": "Religion", "emoji": "🕌", "requiredLessons": 2, "color": "0xFF1B7A6B"}
+  ],
+  "levels": [
+    {"level": 1, "title": "مستكشف مبتدئ", "titleEn": "Beginner Explorer", "minLessons": 0},
+    {"level": 2, "title": "مستكشف الثقافة", "titleEn": "Culture Explorer", "minLessons": 5},
+    {"level": 3, "title": "مستكشف الثقافة السعودية", "titleEn": "Saudi Culture Explorer", "minLessons": 10},
+    {"level": 4, "title": "سفير صغير", "titleEn": "Little Ambassador", "minLessons": 15},
+    {"level": 5, "title": "فخر الوطن", "titleEn": "Pride of the Homeland", "minLessons": 20}
+  ]
+}

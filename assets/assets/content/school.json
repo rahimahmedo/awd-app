@@ -1,0 +1,24 @@
+{
+  "version": "1.0.0",
+  "class": {
+    "id": "cls01",
+    "name": "الصف الأول - مجموعة أ",
+    "teacher": "أ. منى العتيبي",
+    "school": "المدرسة السعودية في لندن",
+    "units": [
+      {"title": "التحيات والعائلة", "titleEn": "Greetings & Family", "lessons": 5, "emoji": "👋"},
+      {"title": "الطعام والضيافة", "titleEn": "Food & Hospitality", "lessons": 4, "emoji": "🍽️"},
+      {"title": "الملابس التقليدية", "titleEn": "Traditional Clothing", "lessons": 3, "emoji": "👕"},
+      {"title": "الجغرافيا والمدن", "titleEn": "Geography & Cities", "lessons": 4, "emoji": "🗺️"},
+      {"title": "الأعياد والمناسبات", "titleEn": "Eids & Occasions", "lessons": 4, "emoji": "🕌"}
+    ],
+    "students": [
+      {"name": "سعود", "age": 7, "lessonsDone": 12, "avgPronunciation": 88, "presentLastSession": true},
+      {"name": "ليلى", "age": 6, "lessonsDone": 15, "avgPronunciation": 92, "presentLastSession": true},
+      {"name": "تركي", "age": 7, "lessonsDone": 8, "avgPronunciation": 74, "presentLastSession": false},
+      {"name": "جواهر", "age": 6, "lessonsDone": 20, "avgPronunciation": 95, "presentLastSession": true},
+      {"name": "ناصر", "age": 8, "lessonsDone": 6, "avgPronunciation": 69, "presentLastSession": true},
+      {"name": "ريم", "age": 7, "lessonsDone": 11, "avgPronunciation": 81, "presentLastSession": false}
+    ]
+  }
+}

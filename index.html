@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <base href="/awd-app/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="description" content="عَوْد — تطبيق يعلّم الأطفال السعوديين في الخارج اللغة العربية والثقافة السعودية ويربطهم بجذورهم.">
+  <meta name="theme-color" content="#1B7A4B">
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:title" content="عَوْد — عودة إلى الجذور">
+  <meta property="og:description" content="تعليم الأطفال السعوديين في الخارج اللغة العربية والثقافة السعودية.">
+  <meta property="og:type" content="website">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="عَوْد">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>عَوْد — عودة إلى الجذور</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    /* Branded splash while Flutter boots */
+    body { margin: 0; background: #FFFDF8; }
+    #boot {
+      position: fixed; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 10px;
+      background: linear-gradient(#1B7A4B, #0F5234); color: #fff;
+      font-family: -apple-system, "Segoe UI", Tahoma, sans-serif; z-index: 9;
+      transition: opacity .4s ease;
+    }
+    #boot.hide { opacity: 0; pointer-events: none; }
+    #boot .palm { font-size: 64px; }
+    #boot .name { font-size: 48px; font-weight: 900; }
+    #boot .tag { opacity: .8; }
+  </style>
+</head>
+<body>
+  <div id="boot">
+    <div class="palm">🌴</div>
+    <div class="name">عَوْد</div>
+    <div class="tag">عودة إلى الجذور</div>
+  </div>
+  <script>
+    // Hide the splash once Flutter has rendered its first frame.
+    window.addEventListener('flutter-first-frame', function () {
+      var b = document.getElementById('boot');
+      if (b) { b.classList.add('hide'); setTimeout(function(){ b.remove(); }, 500); }
+    });
+  </script>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+{
+  "version": "1.1.0",
+  "stories": [
+    {
+      "id": "s01",
+      "title": "الذيب والسبع غنمات",
+      "titleEn": "The Wolf and the Seven Goats",
+      "narrator": "الجدّة نورة",
+      "narratorEn": "Grandmother Noura",
+      "region": "نجد",
+      "durationSeconds": 180,
+      "thumbnailEmoji": "🐺",
+      "culturalNote": "حكاية شعبية تُروى للأطفال قبل النوم، تعلّمهم الحذر والطاعة.",
+      "subtitles": [
+        {"start": 0, "ar": "كان فيه أم غنم وعندها سبع غنمات صغار", "en": "There was a mother goat with seven little kids", "glossary": [{"word": "غنمات", "meaningEn": "goats / kids"}, {"word": "صغار", "meaningEn": "little ones"}]},
+        {"start": 7, "ar": "قالت لهم لا تفتحون الباب لأحد", "en": "She told them: don't open the door for anyone", "glossary": [{"word": "الباب", "meaningEn": "the door"}, {"word": "لأحد", "meaningEn": "for anyone"}]},
+        {"start": 14, "ar": "جاء الذيب وخبط على الباب", "en": "The wolf came and knocked on the door", "glossary": [{"word": "الذيب", "meaningEn": "the wolf"}, {"word": "خبط", "meaningEn": "knocked"}]},
+        {"start": 21, "ar": "بس الغنمات كانوا أذكياء وما فتحوا", "en": "But the kids were clever and did not open", "glossary": [{"word": "أذكياء", "meaningEn": "clever"}, {"word": "فتحوا", "meaningEn": "opened"}]}
+      ]
+    },
+    {
+      "id": "s02",
+      "title": "حمدة والقمر",
+      "titleEn": "Hamda and the Moon",
+      "narrator": "الجدّة موضي",
+      "narratorEn": "Grandmother Moudhi",
+      "region": "الجنوب",
+      "durationSeconds": 150,
+      "thumbnailEmoji": "🌙",
+      "culturalNote": "قصة عن بنت صغيرة تحب النجوم، تعلّم الأطفال حب الطبيعة والصبر.",
+      "subtitles": [
+        {"start": 0, "ar": "حمدة بنت صغيرة تحب تطالع القمر كل ليلة", "en": "Hamda is a little girl who loves to watch the moon each night", "glossary": [{"word": "تطالع", "meaningEn": "watches"}, {"word": "ليلة", "meaningEn": "night"}]},
+        {"start": 8, "ar": "سألت جدّتها وين يروح القمر بالنهار", "en": "She asked her grandmother: where does the moon go in the day?", "glossary": [{"word": "وين", "meaningEn": "where"}, {"word": "بالنهار", "meaningEn": "during the day"}]},
+        {"start": 16, "ar": "ضحكت الجدّة وقالت ينام مثلك يا حمدة", "en": "The grandmother laughed and said: it sleeps like you, Hamda", "glossary": [{"word": "ضحكت", "meaningEn": "laughed"}, {"word": "ينام", "meaningEn": "sleeps"}]}
+      ]
+    },
+    {
+      "id": "s03",
+      "title": "الصياد والسمكة",
+      "titleEn": "The Fisherman and the Fish",
+      "narrator": "الجدّ سالم",
+      "narratorEn": "Grandfather Salem",
+      "region": "الساحل الشرقي",
+      "durationSeconds": 200,
+      "thumbnailEmoji": "🐟",
+      "culturalNote": "من قصص الغوص وصيد اللؤلؤ قديماً في الخليج، تعلّم القناعة.",
+      "subtitles": [
+        {"start": 0, "ar": "صياد طيّب كان يصيد السمك كل يوم", "en": "A kind fisherman used to catch fish every day", "glossary": [{"word": "صياد", "meaningEn": "fisherman"}, {"word": "يصيد", "meaningEn": "catches"}]},
+        {"start": 9, "ar": "يوم اصطاد سمكة ذهبية تتكلم", "en": "One day he caught a golden fish that could talk", "glossary": [{"word": "ذهبية", "meaningEn": "golden"}, {"word": "تتكلم", "meaningEn": "talks"}]},
+        {"start": 18, "ar": "قالت له اطلب أمنية وأنا أحققها", "en": "It said to him: make a wish and I will grant it", "glossary": [{"word": "أمنية", "meaningEn": "a wish"}, {"word": "أحققها", "meaningEn": "grant it"}]}
+      ]
+    },
+    {
+      "id": "s04",
+      "title": "نخلة الجدّ",
+      "titleEn": "Grandfather's Palm Tree",
+      "narrator": "الجدّ علي",
+      "narratorEn": "Grandfather Ali",
+      "region": "نجد",
+      "durationSeconds": 165,
+      "thumbnailEmoji": "🌴",
+      "culturalNote": "النخلة رمز العطاء في الثقافة السعودية، والقصة عن الصبر والزراعة.",
+      "subtitles": [
+        {"start": 0, "ar": "زرع الجدّ نخلة صغيرة في الحوش", "en": "Grandfather planted a small palm tree in the yard", "glossary": [{"word": "زرع", "meaningEn": "planted"}, {"word": "الحوش", "meaningEn": "the courtyard"}]},
+        {"start": 8, "ar": "كل يوم يسقيها ويصبر عليها", "en": "Every day he waters it and is patient with it", "glossary": [{"word": "يسقيها", "meaningEn": "waters it"}, {"word": "يصبر", "meaningEn": "is patient"}]},
+        {"start": 16, "ar": "وبعد سنين صارت نخلة كبيرة تعطي تمر", "en": "After years it became a big palm giving dates", "glossary": [{"word": "سنين", "meaningEn": "years"}, {"word": "تعطي", "meaningEn": "gives"}]}
+      ]
+    },
+    {
+      "id": "s05",
+      "title": "العصفور الشجاع",
+      "titleEn": "The Brave Sparrow",
+      "narrator": "الجدّة هيا",
+      "narratorEn": "Grandmother Haya",
+      "region": "الحجاز",
+      "durationSeconds": 140,
+      "thumbnailEmoji": "🐦",
+      "culturalNote": "قصة عن الشجاعة ومساعدة الآخرين، محبوبة عند الصغار.",
+      "subtitles": [
+        {"start": 0, "ar": "عصفور صغير شاف نار في الغابة", "en": "A small sparrow saw a fire in the forest", "glossary": [{"word": "عصفور", "meaningEn": "sparrow"}, {"word": "نار", "meaningEn": "fire"}]},
+        {"start": 7, "ar": "راح يجيب ماي بمنقاره عشان يطفيها", "en": "He went to bring water in his beak to put it out", "glossary": [{"word": "ماي", "meaningEn": "water"}, {"word": "منقاره", "meaningEn": "his beak"}]},
+        {"start": 15, "ar": "كل الحيوانات أحبّت شجاعته", "en": "All the animals loved his courage", "glossary": [{"word": "أحبّت", "meaningEn": "loved"}, {"word": "شجاعته", "meaningEn": "his courage"}]}
+      ]
+    },
+    {
+      "id": "s06",
+      "title": "ليلة العيد",
+      "titleEn": "The Night of Eid",
+      "narrator": "الجدّة نورة",
+      "narratorEn": "Grandmother Noura",
+      "region": "نجد",
+      "durationSeconds": 175,
+      "thumbnailEmoji": "🌙",
+      "culturalNote": "تصف فرحة الأطفال ليلة العيد وعادات العائلة السعودية.",
+      "subtitles": [
+        {"start": 0, "ar": "ليلة العيد الكل فرحان ولابس جديد", "en": "On Eid night everyone is happy and wearing new clothes", "glossary": [{"word": "فرحان", "meaningEn": "happy"}, {"word": "جديد", "meaningEn": "new"}]},
+        {"start": 8, "ar": "الأطفال يجمعون العيدية من الكبار", "en": "The children collect Eid money from the elders", "glossary": [{"word": "يجمعون", "meaningEn": "collect"}, {"word": "العيدية", "meaningEn": "Eid money"}]},
+        {"start": 16, "ar": "والجدّة تسوّي أحلى كعك العيد", "en": "And grandmother makes the best Eid cookies", "glossary": [{"word": "تسوّي", "meaningEn": "makes"}, {"word": "كعك", "meaningEn": "cookies"}]}
+      ]
+    }
+  ]
+}

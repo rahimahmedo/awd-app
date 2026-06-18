@@ -1,0 +1,767 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-06-18",
+  "dialects": ["najdi", "hijazi", "southern", "gulf"],
+  "lessons": [
+    {
+      "id": "l01",
+      "day": 1,
+      "title": "صباح الخير",
+      "titleEn": "Good Morning",
+      "category": "greetings",
+      "stampCategory": "greetings",
+      "dialect": "najdi",
+      "estimatedMinutes": 8,
+      "greeting": {
+        "phrase": "صباح الخير",
+        "transliteration": "sabah al-khair",
+        "meaningEn": "Good morning",
+        "videoActor": "child_layla",
+        "responsePhrase": "صباح النور",
+        "responseMeaningEn": "Reply: morning of light"
+      },
+      "wordOfDay": {
+        "word": "كشتة",
+        "transliteration": "kashta",
+        "meaningEn": "A desert picnic / outing trip",
+        "dialect": "najdi",
+        "exampleSentence": "نروح كشتة في آخر الأسبوع",
+        "exampleMeaningEn": "We go on a desert outing on the weekend",
+        "culturalNote": "الكشتة عادة سعودية محبوبة، حيث تخرج العائلات إلى الصحراء للتخييم وشرب القهوة."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "وصّل الكلمة بالصورة",
+        "pairs": [
+          {"id": "dates", "word": "تمر", "meaningEn": "Dates", "emoji": "🌴"},
+          {"id": "dallah", "word": "دلّة", "meaningEn": "Coffee pot", "emoji": "🫖"},
+          {"id": "thobe", "word": "ثوب", "meaningEn": "Thobe", "emoji": "👳"},
+          {"id": "camel", "word": "جمل", "meaningEn": "Camel", "emoji": "🐪"}
+        ]
+      },
+      "practiceWord": "صباح الخير"
+    },
+    {
+      "id": "l02",
+      "day": 2,
+      "title": "كيف حالك",
+      "titleEn": "How are you",
+      "category": "greetings",
+      "stampCategory": "greetings",
+      "dialect": "najdi",
+      "estimatedMinutes": 8,
+      "greeting": {
+        "phrase": "كيف حالك؟",
+        "transliteration": "kayf halak?",
+        "meaningEn": "How are you?",
+        "videoActor": "child_saud",
+        "responsePhrase": "بخير الحمدلله",
+        "responseMeaningEn": "Reply: fine, praise God"
+      },
+      "wordOfDay": {
+        "word": "طيّب",
+        "transliteration": "tayyib",
+        "meaningEn": "Good / okay / fine",
+        "dialect": "najdi",
+        "exampleSentence": "أنا طيّب وانت؟",
+        "exampleMeaningEn": "I'm good, and you?",
+        "culturalNote": "كلمة (طيّب) من أكثر الكلمات استخداماً في الحوار اليومي السعودي."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "وصّل الكلمة بالصورة",
+        "pairs": [
+          {"id": "coffee", "word": "قهوة", "meaningEn": "Arabic coffee", "emoji": "☕"},
+          {"id": "sweet", "word": "حلا", "meaningEn": "Dessert / sweets", "emoji": "🍰"},
+          {"id": "house", "word": "بيت", "meaningEn": "House", "emoji": "🏠"},
+          {"id": "sun", "word": "شمس", "meaningEn": "Sun", "emoji": "☀️"}
+        ]
+      },
+      "practiceWord": "كيف حالك"
+    },
+    {
+      "id": "l03",
+      "day": 3,
+      "title": "أهلاً وسهلاً",
+      "titleEn": "Welcome",
+      "category": "greetings",
+      "stampCategory": "greetings",
+      "dialect": "hijazi",
+      "estimatedMinutes": 7,
+      "greeting": {
+        "phrase": "أهلاً وسهلاً",
+        "transliteration": "ahlan wa sahlan",
+        "meaningEn": "Welcome",
+        "videoActor": "grandma_noura",
+        "responsePhrase": "أهلين فيك",
+        "responseMeaningEn": "Reply: welcome to you too"
+      },
+      "wordOfDay": {
+        "word": "هلا",
+        "transliteration": "hala",
+        "meaningEn": "Hi / welcome (warm)",
+        "dialect": "hijazi",
+        "exampleSentence": "هلا والله بالضيوف",
+        "exampleMeaningEn": "Welcome, by God, to the guests",
+        "culturalNote": "الترحيب بالضيف ركن أساسي في الثقافة السعودية، ويبدأ دائماً بكلمات حارة."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "وصّل الكلمة بالصورة",
+        "pairs": [
+          {"id": "guest", "word": "ضيف", "meaningEn": "Guest", "emoji": "🤝"},
+          {"id": "door", "word": "باب", "meaningEn": "Door", "emoji": "🚪"},
+          {"id": "tea", "word": "شاي", "meaningEn": "Tea", "emoji": "🍵"},
+          {"id": "incense", "word": "بخور", "meaningEn": "Incense", "emoji": "💨"}
+        ]
+      },
+      "practiceWord": "أهلا وسهلا"
+    },
+    {
+      "id": "l04",
+      "day": 4,
+      "title": "تمر وقهوة",
+      "titleEn": "Dates and Coffee",
+      "category": "food",
+      "stampCategory": "food",
+      "dialect": "najdi",
+      "estimatedMinutes": 9,
+      "greeting": {
+        "phrase": "تفضّل",
+        "transliteration": "tfaddal",
+        "meaningEn": "Please, go ahead / help yourself",
+        "videoActor": "grandpa_ali",
+        "responsePhrase": "الله يعطيك العافية",
+        "responseMeaningEn": "Reply: may God give you wellness"
+      },
+      "wordOfDay": {
+        "word": "تمر",
+        "transliteration": "tamr",
+        "meaningEn": "Dates",
+        "dialect": "najdi",
+        "exampleSentence": "نقدّم التمر مع القهوة للضيوف",
+        "exampleMeaningEn": "We serve dates with coffee to guests",
+        "culturalNote": "لماذا نقدّم التمر مع القهوة؟ لأن مرارة القهوة تتوازن مع حلاوة التمر، وهي عادة عمرها مئات السنين."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "أطعمة سعودية",
+        "pairs": [
+          {"id": "kabsa", "word": "كبسة", "meaningEn": "Kabsa (rice dish)", "emoji": "🍚"},
+          {"id": "dates2", "word": "تمر", "meaningEn": "Dates", "emoji": "🌴"},
+          {"id": "coffee2", "word": "قهوة", "meaningEn": "Arabic coffee", "emoji": "☕"},
+          {"id": "samosa", "word": "سمبوسة", "meaningEn": "Samosa", "emoji": "🥟"}
+        ]
+      },
+      "practiceWord": "تمر وقهوة"
+    },
+    {
+      "id": "l05",
+      "day": 5,
+      "title": "الثوب والشماغ",
+      "titleEn": "Thobe and Shemagh",
+      "category": "clothing",
+      "stampCategory": "clothing",
+      "dialect": "najdi",
+      "estimatedMinutes": 8,
+      "greeting": {
+        "phrase": "ما شاء الله",
+        "transliteration": "ma sha Allah",
+        "meaningEn": "What God has willed (admiration)",
+        "videoActor": "child_saud",
+        "responsePhrase": "تبارك الله",
+        "responseMeaningEn": "Reply: blessed be God"
+      },
+      "wordOfDay": {
+        "word": "شماغ",
+        "transliteration": "shmagh",
+        "meaningEn": "The red-and-white head cloth",
+        "dialect": "najdi",
+        "exampleSentence": "لبس الثوب والشماغ للعيد",
+        "exampleMeaningEn": "He wore the thobe and shemagh for Eid",
+        "culturalNote": "الثوب الأبيض رمز للبساطة والنقاء، ويُلبس في المناسبات والحياة اليومية."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "ملابس سعودية",
+        "pairs": [
+          {"id": "thobe2", "word": "ثوب", "meaningEn": "Thobe", "emoji": "👳"},
+          {"id": "shmagh", "word": "شماغ", "meaningEn": "Shemagh", "emoji": "🧣"},
+          {"id": "abaya", "word": "عباية", "meaningEn": "Abaya", "emoji": "🥻"},
+          {"id": "bisht", "word": "بشت", "meaningEn": "Cloak (bisht)", "emoji": "🧥"}
+        ]
+      },
+      "practiceWord": "الثوب والشماغ"
+    },
+    {
+      "id": "l06",
+      "day": 6,
+      "title": "عائلتي",
+      "titleEn": "My Family",
+      "category": "family",
+      "stampCategory": "greetings",
+      "dialect": "najdi",
+      "estimatedMinutes": 9,
+      "greeting": {
+        "phrase": "يا جدّي",
+        "transliteration": "ya jaddi",
+        "meaningEn": "O my grandfather",
+        "videoActor": "child_layla",
+        "responsePhrase": "نعم يا ولدي",
+        "responseMeaningEn": "Reply: yes my child"
+      },
+      "wordOfDay": {
+        "word": "جدّة",
+        "transliteration": "jaddah",
+        "meaningEn": "Grandmother",
+        "dialect": "najdi",
+        "exampleSentence": "جدّتي تسوّي أطيب كبسة",
+        "exampleMeaningEn": "My grandmother makes the best kabsa",
+        "culturalNote": "الجدّ والجدّة لهما مكانة عظيمة، ونتعلم منهم القصص والحكم."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "أفراد العائلة",
+        "pairs": [
+          {"id": "grandpa", "word": "جدّ", "meaningEn": "Grandfather", "emoji": "👴"},
+          {"id": "grandma", "word": "جدّة", "meaningEn": "Grandmother", "emoji": "👵"},
+          {"id": "dad", "word": "أبو", "meaningEn": "Father", "emoji": "👨"},
+          {"id": "mom", "word": "أم", "meaningEn": "Mother", "emoji": "👩"}
+        ]
+      },
+      "practiceWord": "عائلتي"
+    },
+    {
+      "id": "l07",
+      "day": 7,
+      "title": "الأرقام ١-٥",
+      "titleEn": "Numbers 1-5",
+      "category": "numbers",
+      "stampCategory": "greetings",
+      "dialect": "najdi",
+      "estimatedMinutes": 7,
+      "greeting": {
+        "phrase": "يلّا نعدّ",
+        "transliteration": "yalla n'idd",
+        "meaningEn": "Let's count",
+        "videoActor": "child_saud",
+        "responsePhrase": "واحد، اثنين، ثلاثة",
+        "responseMeaningEn": "Reply: one, two, three"
+      },
+      "wordOfDay": {
+        "word": "خمسة",
+        "transliteration": "khamsah",
+        "meaningEn": "Five",
+        "dialect": "najdi",
+        "exampleSentence": "عندي خمسة تمرات",
+        "exampleMeaningEn": "I have five dates",
+        "culturalNote": "تعلّم الأرقام بالعربية يساعد الطفل على العدّ مع جدّته في المطبخ."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "الأرقام",
+        "pairs": [
+          {"id": "one", "word": "واحد", "meaningEn": "One", "emoji": "1️⃣"},
+          {"id": "two", "word": "اثنين", "meaningEn": "Two", "emoji": "2️⃣"},
+          {"id": "three", "word": "ثلاثة", "meaningEn": "Three", "emoji": "3️⃣"},
+          {"id": "five", "word": "خمسة", "meaningEn": "Five", "emoji": "5️⃣"}
+        ]
+      },
+      "practiceWord": "خمسة"
+    },
+    {
+      "id": "l08",
+      "day": 8,
+      "title": "الألوان",
+      "titleEn": "Colors",
+      "category": "colors",
+      "stampCategory": "greetings",
+      "dialect": "hijazi",
+      "estimatedMinutes": 7,
+      "greeting": {
+        "phrase": "شوف الألوان",
+        "transliteration": "shoof al-alwan",
+        "meaningEn": "Look at the colors",
+        "videoActor": "child_layla",
+        "responsePhrase": "أحمر وأخضر",
+        "responseMeaningEn": "Reply: red and green"
+      },
+      "wordOfDay": {
+        "word": "أخضر",
+        "transliteration": "akhdar",
+        "meaningEn": "Green",
+        "dialect": "hijazi",
+        "exampleSentence": "علم السعودية أخضر",
+        "exampleMeaningEn": "The Saudi flag is green",
+        "culturalNote": "اللون الأخضر لون العلم السعودي ويرمز للنماء والإسلام."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "الألوان",
+        "pairs": [
+          {"id": "green", "word": "أخضر", "meaningEn": "Green", "emoji": "🟢"},
+          {"id": "red", "word": "أحمر", "meaningEn": "Red", "emoji": "🔴"},
+          {"id": "white", "word": "أبيض", "meaningEn": "White", "emoji": "⚪"},
+          {"id": "gold", "word": "ذهبي", "meaningEn": "Gold", "emoji": "🟡"}
+        ]
+      },
+      "practiceWord": "أخضر"
+    },
+    {
+      "id": "l09",
+      "day": 9,
+      "title": "في البيت",
+      "titleEn": "At Home",
+      "category": "home",
+      "stampCategory": "greetings",
+      "dialect": "najdi",
+      "estimatedMinutes": 8,
+      "greeting": {
+        "phrase": "تعال البيت",
+        "transliteration": "ta'al al-bait",
+        "meaningEn": "Come home",
+        "videoActor": "grandma_noura",
+        "responsePhrase": "جاي حالاً",
+        "responseMeaningEn": "Reply: coming right away"
+      },
+      "wordOfDay": {
+        "word": "مجلس",
+        "transliteration": "majlis",
+        "meaningEn": "Sitting room (for guests)",
+        "dialect": "najdi",
+        "exampleSentence": "الضيوف في المجلس",
+        "exampleMeaningEn": "The guests are in the majlis",
+        "culturalNote": "المجلس قلب البيت السعودي، حيث يُستقبل الضيوف وتُروى القصص."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "في البيت",
+        "pairs": [
+          {"id": "majlis", "word": "مجلس", "meaningEn": "Majlis", "emoji": "🛋️"},
+          {"id": "kitchen", "word": "مطبخ", "meaningEn": "Kitchen", "emoji": "🍳"},
+          {"id": "room", "word": "غرفة", "meaningEn": "Room", "emoji": "🚪"},
+          {"id": "garden", "word": "حوش", "meaningEn": "Courtyard", "emoji": "🌳"}
+        ]
+      },
+      "practiceWord": "مجلس"
+    },
+    {
+      "id": "l10",
+      "day": 10,
+      "title": "رمضان كريم",
+      "titleEn": "Ramadan Kareem",
+      "category": "religion",
+      "stampCategory": "religion",
+      "dialect": "najdi",
+      "estimatedMinutes": 9,
+      "greeting": {
+        "phrase": "رمضان كريم",
+        "transliteration": "ramadan kareem",
+        "meaningEn": "Generous Ramadan (greeting)",
+        "videoActor": "grandpa_ali",
+        "responsePhrase": "الله أكرم",
+        "responseMeaningEn": "Reply: God is more generous"
+      },
+      "wordOfDay": {
+        "word": "فطور",
+        "transliteration": "futoor",
+        "meaningEn": "Iftar (breaking the fast)",
+        "dialect": "najdi",
+        "exampleSentence": "نفطر على تمر وماء",
+        "exampleMeaningEn": "We break our fast with dates and water",
+        "culturalNote": "في رمضان تجتمع العائلة على الفطور، ونبدأ بالتمر اقتداءً بالسنة."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "رمضان",
+        "pairs": [
+          {"id": "lantern", "word": "فانوس", "meaningEn": "Lantern", "emoji": "🏮"},
+          {"id": "moon", "word": "هلال", "meaningEn": "Crescent", "emoji": "🌙"},
+          {"id": "dates3", "word": "تمر", "meaningEn": "Dates", "emoji": "🌴"},
+          {"id": "prayer", "word": "صلاة", "meaningEn": "Prayer", "emoji": "🕌"}
+        ]
+      },
+      "practiceWord": "رمضان كريم"
+    },
+    {
+      "id": "l11",
+      "day": 11,
+      "title": "عيد مبارك",
+      "titleEn": "Blessed Eid",
+      "category": "religion",
+      "stampCategory": "religion",
+      "dialect": "hijazi",
+      "estimatedMinutes": 8,
+      "greeting": {
+        "phrase": "عيد مبارك",
+        "transliteration": "eid mubarak",
+        "meaningEn": "Blessed Eid",
+        "videoActor": "child_layla",
+        "responsePhrase": "وأنت بخير",
+        "responseMeaningEn": "Reply: and you too well"
+      },
+      "wordOfDay": {
+        "word": "عيدية",
+        "transliteration": "eidiyah",
+        "meaningEn": "Eid money gift for children",
+        "dialect": "hijazi",
+        "exampleSentence": "أخذت عيدية من جدّي",
+        "exampleMeaningEn": "I got Eid money from my grandfather",
+        "culturalNote": "العيدية فرحة الأطفال في العيد، يعطيها الكبار للصغار."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "العيد",
+        "pairs": [
+          {"id": "gift", "word": "هدية", "meaningEn": "Gift", "emoji": "🎁"},
+          {"id": "money", "word": "عيدية", "meaningEn": "Eid money", "emoji": "💵"},
+          {"id": "sweets", "word": "حلا", "meaningEn": "Sweets", "emoji": "🍬"},
+          {"id": "clothes", "word": "جديد", "meaningEn": "New (clothes)", "emoji": "👕"}
+        ]
+      },
+      "practiceWord": "عيد مبارك"
+    },
+    {
+      "id": "l12",
+      "day": 12,
+      "title": "الصحراء",
+      "titleEn": "The Desert",
+      "category": "geography",
+      "stampCategory": "geography",
+      "dialect": "najdi",
+      "estimatedMinutes": 8,
+      "greeting": {
+        "phrase": "يلّا كشتة",
+        "transliteration": "yalla kashta",
+        "meaningEn": "Let's go on a desert outing",
+        "videoActor": "child_saud",
+        "responsePhrase": "يلّا نروح",
+        "responseMeaningEn": "Reply: let's go"
+      },
+      "wordOfDay": {
+        "word": "رمل",
+        "transliteration": "raml",
+        "meaningEn": "Sand",
+        "dialect": "najdi",
+        "exampleSentence": "نلعب في الرمل بالكشتة",
+        "exampleMeaningEn": "We play in the sand on the outing",
+        "culturalNote": "الصحراء جزء من هوية السعودي، والكشتة فيها تجمع العائلة حول النار."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "الصحراء",
+        "pairs": [
+          {"id": "sand", "word": "رمل", "meaningEn": "Sand", "emoji": "🏜️"},
+          {"id": "tent", "word": "خيمة", "meaningEn": "Tent", "emoji": "⛺"},
+          {"id": "fire", "word": "نار", "meaningEn": "Fire", "emoji": "🔥"},
+          {"id": "star", "word": "نجمة", "meaningEn": "Star", "emoji": "⭐"}
+        ]
+      },
+      "practiceWord": "الصحراء"
+    },
+    {
+      "id": "l13",
+      "day": 13,
+      "title": "الرياض",
+      "titleEn": "Riyadh",
+      "category": "geography",
+      "stampCategory": "geography",
+      "dialect": "najdi",
+      "estimatedMinutes": 8,
+      "greeting": {
+        "phrase": "من وين أنت؟",
+        "transliteration": "min wain inta?",
+        "meaningEn": "Where are you from?",
+        "videoActor": "grandpa_ali",
+        "responsePhrase": "أنا من الرياض",
+        "responseMeaningEn": "Reply: I'm from Riyadh"
+      },
+      "wordOfDay": {
+        "word": "عاصمة",
+        "transliteration": "asimah",
+        "meaningEn": "Capital city",
+        "dialect": "najdi",
+        "exampleSentence": "الرياض عاصمة السعودية",
+        "exampleMeaningEn": "Riyadh is the capital of Saudi Arabia",
+        "culturalNote": "الرياض العاصمة، وفيها برج المملكة وقصر المصمك التاريخي."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "مدن سعودية",
+        "pairs": [
+          {"id": "riyadh", "word": "الرياض", "meaningEn": "Riyadh", "emoji": "🏙️"},
+          {"id": "makkah", "word": "مكة", "meaningEn": "Makkah", "emoji": "🕋"},
+          {"id": "jeddah", "word": "جدة", "meaningEn": "Jeddah", "emoji": "🌊"},
+          {"id": "abha", "word": "أبها", "meaningEn": "Abha", "emoji": "⛰️"}
+        ]
+      },
+      "practiceWord": "الرياض"
+    },
+    {
+      "id": "l14",
+      "day": 14,
+      "title": "الحيوانات",
+      "titleEn": "Animals",
+      "category": "animals",
+      "stampCategory": "greetings",
+      "dialect": "southern",
+      "estimatedMinutes": 7,
+      "greeting": {
+        "phrase": "شوف الجمل",
+        "transliteration": "shoof al-jamal",
+        "meaningEn": "Look at the camel",
+        "videoActor": "child_layla",
+        "responsePhrase": "كبير وجميل",
+        "responseMeaningEn": "Reply: big and beautiful"
+      },
+      "wordOfDay": {
+        "word": "جمل",
+        "transliteration": "jamal",
+        "meaningEn": "Camel",
+        "dialect": "southern",
+        "exampleSentence": "الجمل سفينة الصحراء",
+        "exampleMeaningEn": "The camel is the ship of the desert",
+        "culturalNote": "الجمل رفيق الإنسان في الصحراء منذ القدم، ويُسمى سفينة الصحراء."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "الحيوانات",
+        "pairs": [
+          {"id": "camel2", "word": "جمل", "meaningEn": "Camel", "emoji": "🐪"},
+          {"id": "horse", "word": "حصان", "meaningEn": "Horse", "emoji": "🐎"},
+          {"id": "sheep", "word": "خروف", "meaningEn": "Sheep", "emoji": "🐑"},
+          {"id": "falcon", "word": "صقر", "meaningEn": "Falcon", "emoji": "🦅"}
+        ]
+      },
+      "practiceWord": "جمل"
+    },
+    {
+      "id": "l15",
+      "day": 15,
+      "title": "أيام الأسبوع",
+      "titleEn": "Days of the Week",
+      "category": "time",
+      "stampCategory": "greetings",
+      "dialect": "najdi",
+      "estimatedMinutes": 8,
+      "greeting": {
+        "phrase": "اليوم الجمعة",
+        "transliteration": "al-yawm al-jum'ah",
+        "meaningEn": "Today is Friday",
+        "videoActor": "grandma_noura",
+        "responsePhrase": "جمعة مباركة",
+        "responseMeaningEn": "Reply: blessed Friday"
+      },
+      "wordOfDay": {
+        "word": "جمعة",
+        "transliteration": "jum'ah",
+        "meaningEn": "Friday",
+        "dialect": "najdi",
+        "exampleSentence": "نجتمع كل جمعة عند جدّي",
+        "exampleMeaningEn": "We gather every Friday at my grandfather's",
+        "culturalNote": "يوم الجمعة يوم اجتماع العائلة الكبيرة على الغداء عند الجدّ."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "الأيام",
+        "pairs": [
+          {"id": "friday", "word": "جمعة", "meaningEn": "Friday", "emoji": "🕌"},
+          {"id": "saturday", "word": "سبت", "meaningEn": "Saturday", "emoji": "📅"},
+          {"id": "sunday", "word": "أحد", "meaningEn": "Sunday", "emoji": "🌅"},
+          {"id": "today", "word": "اليوم", "meaningEn": "Today", "emoji": "⏰"}
+        ]
+      },
+      "practiceWord": "جمعة"
+    },
+    {
+      "id": "l16",
+      "day": 16,
+      "title": "الطعام اللذيذ",
+      "titleEn": "Delicious Food",
+      "category": "food",
+      "stampCategory": "food",
+      "dialect": "hijazi",
+      "estimatedMinutes": 9,
+      "greeting": {
+        "phrase": "بالعافية",
+        "transliteration": "bil-afyah",
+        "meaningEn": "Enjoy your meal",
+        "videoActor": "grandma_noura",
+        "responsePhrase": "الله يعافيك",
+        "responseMeaningEn": "Reply: may God keep you well"
+      },
+      "wordOfDay": {
+        "word": "كبسة",
+        "transliteration": "kabsah",
+        "meaningEn": "Kabsa (national rice dish)",
+        "dialect": "hijazi",
+        "exampleSentence": "الكبسة أكلتنا المفضلة",
+        "exampleMeaningEn": "Kabsa is our favorite dish",
+        "culturalNote": "الكبسة الطبق الوطني، أرز مع اللحم والبهارات، تجمع العائلة على صحن واحد."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "أطباق سعودية",
+        "pairs": [
+          {"id": "kabsa2", "word": "كبسة", "meaningEn": "Kabsa", "emoji": "🍚"},
+          {"id": "jareesh", "word": "جريش", "meaningEn": "Jareesh", "emoji": "🥣"},
+          {"id": "mutabbaq", "word": "مطبق", "meaningEn": "Mutabbaq", "emoji": "🥙"},
+          {"id": "luqaimat", "word": "لقيمات", "meaningEn": "Luqaimat", "emoji": "🍩"}
+        ]
+      },
+      "practiceWord": "كبسة"
+    },
+    {
+      "id": "l17",
+      "day": 17,
+      "title": "عبارات مهذبة",
+      "titleEn": "Polite Phrases",
+      "category": "manners",
+      "stampCategory": "greetings",
+      "dialect": "najdi",
+      "estimatedMinutes": 7,
+      "greeting": {
+        "phrase": "من فضلك",
+        "transliteration": "min fadlak",
+        "meaningEn": "Please",
+        "videoActor": "child_saud",
+        "responsePhrase": "تأمر",
+        "responseMeaningEn": "Reply: at your service"
+      },
+      "wordOfDay": {
+        "word": "مشكور",
+        "transliteration": "mashkoor",
+        "meaningEn": "Thank you (you are thanked)",
+        "dialect": "najdi",
+        "exampleSentence": "مشكور على المساعدة",
+        "exampleMeaningEn": "Thank you for the help",
+        "culturalNote": "(مشكور) و(الله يعطيك العافية) من أجمل عبارات الشكر السعودية."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "كلمات مهذبة",
+        "pairs": [
+          {"id": "please", "word": "من فضلك", "meaningEn": "Please", "emoji": "🙏"},
+          {"id": "thanks", "word": "مشكور", "meaningEn": "Thanks", "emoji": "😊"},
+          {"id": "sorry", "word": "آسف", "meaningEn": "Sorry", "emoji": "😔"},
+          {"id": "welcome", "word": "عفواً", "meaningEn": "You're welcome", "emoji": "🤲"}
+        ]
+      },
+      "practiceWord": "من فضلك"
+    },
+    {
+      "id": "l18",
+      "day": 18,
+      "title": "القهوة السعودية",
+      "titleEn": "Saudi Coffee",
+      "category": "food",
+      "stampCategory": "food",
+      "dialect": "najdi",
+      "estimatedMinutes": 9,
+      "greeting": {
+        "phrase": "فنجال قهوة؟",
+        "transliteration": "finjal gahwa?",
+        "meaningEn": "A cup of coffee?",
+        "videoActor": "grandpa_ali",
+        "responsePhrase": "لا هنت",
+        "responseMeaningEn": "Reply: thank you (kindly)"
+      },
+      "wordOfDay": {
+        "word": "فنجال",
+        "transliteration": "finjal",
+        "meaningEn": "Small coffee cup",
+        "dialect": "najdi",
+        "exampleSentence": "صبّ لي فنجال قهوة",
+        "exampleMeaningEn": "Pour me a cup of coffee",
+        "culturalNote": "تُقدّم القهوة من اليمين، ونهزّ الفنجال للدلالة على الاكتفاء."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "أدوات القهوة",
+        "pairs": [
+          {"id": "dallah2", "word": "دلّة", "meaningEn": "Coffee pot", "emoji": "🫖"},
+          {"id": "finjal", "word": "فنجال", "meaningEn": "Coffee cup", "emoji": "☕"},
+          {"id": "hail", "word": "هيل", "meaningEn": "Cardamom", "emoji": "🌰"},
+          {"id": "saffron", "word": "زعفران", "meaningEn": "Saffron", "emoji": "🌸"}
+        ]
+      },
+      "practiceWord": "فنجال قهوة"
+    },
+    {
+      "id": "l19",
+      "day": 19,
+      "title": "اليوم الوطني",
+      "titleEn": "National Day",
+      "category": "history",
+      "stampCategory": "history",
+      "dialect": "najdi",
+      "estimatedMinutes": 9,
+      "greeting": {
+        "phrase": "كل عام وأنتم بخير",
+        "transliteration": "kull aam wantum bikhair",
+        "meaningEn": "Happy National Day (every year well)",
+        "videoActor": "child_layla",
+        "responsePhrase": "وأنت بخير",
+        "responseMeaningEn": "Reply: and you well"
+      },
+      "wordOfDay": {
+        "word": "وطن",
+        "transliteration": "watan",
+        "meaningEn": "Homeland",
+        "dialect": "najdi",
+        "exampleSentence": "أحب وطني السعودية",
+        "exampleMeaningEn": "I love my homeland, Saudi Arabia",
+        "culturalNote": "اليوم الوطني في ٢٣ سبتمبر يحتفل بتوحيد المملكة على يد الملك عبدالعزيز."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "رموز وطنية",
+        "pairs": [
+          {"id": "flag", "word": "علم", "meaningEn": "Flag", "emoji": "🇸🇦"},
+          {"id": "palm", "word": "نخلة", "meaningEn": "Palm tree", "emoji": "🌴"},
+          {"id": "swords", "word": "سيوف", "meaningEn": "Swords", "emoji": "⚔️"},
+          {"id": "homeland", "word": "وطن", "meaningEn": "Homeland", "emoji": "❤️"}
+        ]
+      },
+      "practiceWord": "وطن"
+    },
+    {
+      "id": "l20",
+      "day": 20,
+      "title": "أحب جدّي وجدّتي",
+      "titleEn": "I Love My Grandparents",
+      "category": "family",
+      "stampCategory": "greetings",
+      "dialect": "najdi",
+      "estimatedMinutes": 9,
+      "greeting": {
+        "phrase": "أحبك يا جدّتي",
+        "transliteration": "ahibbik ya jaddati",
+        "meaningEn": "I love you, grandmother",
+        "videoActor": "child_layla",
+        "responsePhrase": "وأنا أحبك يا قلبي",
+        "responseMeaningEn": "Reply: and I love you, my dear"
+      },
+      "wordOfDay": {
+        "word": "حب",
+        "transliteration": "hubb",
+        "meaningEn": "Love",
+        "dialect": "najdi",
+        "exampleSentence": "حب العائلة أغلى شي",
+        "exampleMeaningEn": "Family love is the most precious thing",
+        "culturalNote": "الهدف من رحلتنا: أن يستطيع الطفل التحدث مع جدّه وجدّته بحب وفخر."
+      },
+      "miniGame": {
+        "type": "match",
+        "title": "العائلة والحب",
+        "pairs": [
+          {"id": "heart", "word": "حب", "meaningEn": "Love", "emoji": "❤️"},
+          {"id": "family", "word": "عائلة", "meaningEn": "Family", "emoji": "👨‍👩‍👧‍👦"},
+          {"id": "hug", "word": "حضن", "meaningEn": "Hug", "emoji": "🤗"},
+          {"id": "phone", "word": "اتصال", "meaningEn": "Call", "emoji": "📞"}
+        ]
+      },
+      "practiceWord": "أحبك يا جدّتي"
+    }
+  ]
+}
